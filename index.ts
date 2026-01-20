@@ -1,4 +1,4 @@
-#!/usr/bin/env bun
+#!/usr/bin/env node
 import { createGoogleMcpServer } from "./server-setup";
 import { createHttpTransport } from "./transports/http";
 import { createStdioTransport } from "./transports/stdio";
